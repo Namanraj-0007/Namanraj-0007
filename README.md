@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Namandip Raj 👋</h1>
 
-<p align="left">
-  <a href="https://github.com/Namanraj-0007"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=55D6BE&width=620&height=52&lines=I+build+software+that+solves+real+problems.;Full-stack+engineering+%2B+Generative+AI.;Learning.+Building.+Shipping." alt="Software Engineer | Full-stack and Generative AI" /></a>
+<p align="center">
+  <a href="https://github.com/Namanraj-0007"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1100&color=55D6BE&center=true&vCenter=true&width=620&height=52&lines=I+build+software+that+solves+real+problems.;Full-stack+engineering+%2B+Generative+AI.;Learning.+Building.+Shipping." alt="Software Engineer | Full-stack and Generative AI" /></a>
 </p>
 
 <p align="center"><img src="./assets/developer-night.svg" width="100%" alt="Animated pixel-art developer workspace at night" /></p>
