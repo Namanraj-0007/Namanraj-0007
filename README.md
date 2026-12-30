@@ -10,6 +10,7 @@
   <a href="https://portfolio-07-umber.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=55D6BE" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/namandip-raj-48b639250"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:namandraj0007@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://github.com/Namanraj-0007?tab=achievements"><img src="https://img.shields.io/badge/GitHub_Achievements-0D1117?style=for-the-badge&logo=github&logoColor=55D6BE" alt="View official GitHub achievements" /></a>
 </p>
 
 I'm a Computer Science graduate from VIT Bhopal and a software developer focused on building full-stack applications, practical AI tools, and thoughtful user experiences. Previously a frontend development intern at Tega Industries. Open to Software Engineering, Full-Stack and GenAI opportunities.
