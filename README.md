@@ -47,9 +47,12 @@ I'm a Computer Science graduate from VIT Bhopal and a software developer focused
 | :--- | :--- |
 | [**Desinify AI**](https://github.com/Namanraj-0007/Desinify_AI) | Figma-to-React code generation workspace with editable previews. |
 | [**RouteGuard**](https://github.com/Namanraj-0007/Route-Guard) | Truck route risk planner using forecast weather and interactive maps. |
-| **NamAI Career Copilot** | Resume analysis, ATS insights, career roadmaps and LLM-assisted guidance. |
+| [**NamAI Career Copilot**](https://github.com/Namanraj-0007/NamAI-Carrer-CoPilot) | Resume analysis, ATS insights, career roadmaps and LLM-assisted guidance. |
+| [**LLM MetaForge**](https://github.com/Namanraj-0007/LLM-MetaForge) | Generative AI project focused on LLM workflows. |
+| [**AgriLens**](https://github.com/Namanraj-0007/AgriLens) | ML-based crop yield prediction using weather and soil features. |
+| [**Finance Management**](https://github.com/Namanraj-0007/Finance-Management-) | Personal finance management dashboard. |
+| [**Spotify Analysis Dashboard**](https://github.com/Namanraj-0007/Spotify-Analysis-Dashboard) | Dashboard for exploring Spotify data. |
 | **Intervo AI** | AI-assisted mock interview experience. |
-| **Crop Yield Prediction** | ML-based yield prediction using weather and soil features. |
 | [**Income Tax Calculator**](https://github.com/Namanraj-0007/IncomeTax-Calculator) | Interactive tax calculation tool. |
 
 <p align="center"><a href="https://portfolio-07-umber.vercel.app/">Explore my portfolio ↗</a> · <a href="https://github.com/Namanraj-0007?tab=repositories">View all repositories ↗</a></p>
